@@ -1,0 +1,58 @@
+
+{
+  "config_version": 1,
+  "app": {
+    "name": "Fix It! Little Workshop",
+    "platform": "android"
+  },
+  "ads": {
+    "enabled": true,
+    "test_mode": true,
+
+    "app_open": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-6658570461438784/3507642260"
+    },
+
+    "banner": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-6658570461438784/3840112897"
+    },
+
+    "native": {
+      "enabled": false,
+      "ad_unit_id": ""
+    },
+
+    "interstitial": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-6658570461438784/1508862986",
+      "placement": "level_completion",
+      "minimum_actions_between_ads": 2,
+      "cooldown_seconds": 180,
+      "max_per_session": 2
+    },
+
+    "rewarded": {
+      "enabled": true,
+      "ad_unit_id": "ca-app-pub-6658570461438784/7833900089",
+      "placements": {
+        "hint_shop": {
+          "enabled": true,
+          "reward_amount": 250,
+          "reward_type": "coins"
+        },
+        "level_6_unlock": {
+          "enabled": true,
+          "reward_amount": 1,
+          "reward_type": "level_unlock"
+        }
+      }
+    }
+  },
+
+  "fallback": {
+    "ads_enabled": false,
+    "allow_gameplay_without_ads": true
+  }
+}
