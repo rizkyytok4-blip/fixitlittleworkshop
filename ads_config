@@ -11,12 +11,12 @@
 
     "app_open": {
       "enabled": true,
-      "ad_unit_id": "ca-app-pub-6658570461438784/3507642260"
+      "ad_unit_id": "ca-app-pub-6658570461438784/2696679930"
     },
 
     "banner": {
       "enabled": true,
-      "ad_unit_id": "ca-app-pub-6658570461438784/3840112897"
+      "ad_unit_id": "ca-app-pub-6658570461438784/2116338811"
     },
 
     "native": {
@@ -26,7 +26,7 @@
 
     "interstitial": {
       "enabled": true,
-      "ad_unit_id": "ca-app-pub-6658570461438784/1508862986",
+      "ad_unit_id": "ca-app-pub-6658570461438784/4803968529",
       "placement": "level_completion",
       "minimum_actions_between_ads": 2,
       "cooldown_seconds": 180,
@@ -35,7 +35,7 @@
 
     "rewarded": {
       "enabled": true,
-      "ad_unit_id": "ca-app-pub-6658570461438784/7833900089",
+      "ad_unit_id": "ca-app-pub-6658570461438784/6059453250",
       "placements": {
         "hint_shop": {
           "enabled": true,
